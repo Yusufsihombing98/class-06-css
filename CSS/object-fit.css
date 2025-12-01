@@ -1,0 +1,28 @@
+body {
+  background-color: #acacac;
+}
+
+.container {
+  width: 400px;
+  height: 600px;
+  border: 10px solid red;
+}
+
+.container > img {
+  width: 100%;
+  height: 50%;
+  object-fit: none;
+  object-position: top right;
+}
+
+.aspect-ratio-example {
+  aspect-ratio: 16/9;
+  width: 100%;
+  border: 10px solid red;
+}
+
+.aspect-ratio-example > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

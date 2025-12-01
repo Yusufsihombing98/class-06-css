@@ -1,0 +1,9 @@
+body {
+  background-color: #acacac;
+}
+
+.calc-width-example {
+  background-color: lightblue;
+  padding: 20px;
+  width: calc(100% - 50px);
+}

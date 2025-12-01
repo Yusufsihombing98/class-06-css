@@ -1,0 +1,18 @@
+body {
+  background-color: beige;
+}
+
+.linear-gradient-example {
+  width: 300px;
+  height: 200px;
+  /* background-image: linear-gradient(to right, red, yellow); */
+  /* background-image: radial-gradient(circle at center, red, yellow); */
+  /* background-image: conic-gradient(from 0deg, red,yellow, green, blue, red); */
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}

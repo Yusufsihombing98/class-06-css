@@ -1,0 +1,79 @@
+body {
+  background-color: #acacac;
+}
+
+.translate-example {
+  width: 100px;
+  height: 100px;
+  background-color: lightblue;
+  transform: translate(50px, 100px);
+}
+
+.scale-example {
+  width: 100px;
+  height: 100px;
+  background-color: lightblue;
+  transform: scale(0.3);
+}
+
+.rotate-example {
+  width: 100px;
+  height: 100px;
+  background-color: lightcoral;
+  transform: rotate(45deg) scale(0.3);
+}
+
+.skew-example {
+  width: 100px;
+  height: 100px;
+  background-color: lightyellow;
+  transform: skew(20deg, 10deg);
+}
+
+.trapesium-border {
+  width: 100px;
+  height: 0;
+  border-bottom: 80px solid #4caf50;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  margin: 20px;
+}
+
+.trapesium-skew {
+  width: 150px;
+  height: 80px;
+  background-color: #2196f3;
+  transform: perspective(100px) rotateX(0deg) skewX(-20deg);
+  transform-origin: bottom center;
+  margin: 20px;
+}
+
+.trapesium-pseudo {
+  position: relative;
+  width: 150px;
+  height: 80px;
+  background-color: #ffc107;
+  margin: 20px;
+}
+
+.trapesium-pseudo::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -25px;
+  width: 0;
+  height: 0;
+  border-bottom: 80px solid #ffc107;
+  border-left: 25px sollid transparent;
+}
+
+.trapesium-pseudo::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -25px;
+  width: 0;
+  height: 0;
+  border-bottom: 80px solid #ffc107;
+  border-right: 25px solid red;
+}
